@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# Dados pessoais — NUNCA commitar
+config/perfil.json
+config/curriculos.json
+config/respostas.json
+assets/
+curriculos/
+screenshots/
+logs/
+data/
+
+# Ambiente
+.env
+
+# OS
+.DS_Store
+Thumbs.db

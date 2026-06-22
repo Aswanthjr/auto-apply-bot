@@ -1,0 +1,60 @@
+{
+  "sites": [
+    {
+      "nome": "LinkedIn",
+      "urls_busca": [
+        "https://www.linkedin.com/jobs/search/?keywords=java+developer&location=India&f_WT=2",
+        "https://www.linkedin.com/jobs/search/?keywords=spring+boot+developer&location=India&f_WT=2",
+        "https://www.linkedin.com/jobs/search/?keywords=java+full+stack+developer&location=India&f_WT=2",
+        "https://www.linkedin.com/jobs/search/?keywords=backend+developer+java&location=India&f_WT=2"
+      ],
+      "tipo": "linkedin",
+      "instrucoes": "Use Easy Apply when available. Skip jobs without Easy Apply. Fill all required fields using profile data. Upload resume when prompted.",
+      "ativo": true
+    },
+    {
+      "nome": "Naukri",
+      "urls_busca": [
+        "https://www.naukri.com/java-developer-jobs",
+        "https://www.naukri.com/spring-boot-developer-jobs",
+        "https://www.naukri.com/java-full-stack-developer-jobs",
+        "https://www.naukri.com/backend-developer-java-jobs"
+      ],
+      "tipo": "portal_vagas",
+      "instrucoes": "1. Browse job listings on the search results page. 2. Click each job to view details. 3. Verify the job is relevant (Java, Spring Boot, Backend, Full Stack). 4. Click 'Apply' or 'Easy Apply'. 5. Fill all required form fields using profile data. 6. For open-ended questions, generate a personalized response based on the job description. 7. Upload resume when prompted. 8. Confirm submission. 9. Return to the list and repeat for the next job.",
+      "ativo": true
+    },
+    {
+      "nome": "Internshala",
+      "urls_busca": [
+        "https://internshala.com/jobs/java-developer-jobs/",
+        "https://internshala.com/jobs/backend-developer-jobs/",
+        "https://internshala.com/jobs/full-stack-developer-jobs/"
+      ],
+      "tipo": "portal_vagas",
+      "instrucoes": "1. Browse job listings on results page. 2. Click each job to view details. 3. Check if the job is relevant for Java/Spring Boot/Backend. 4. Click 'Apply Now'. 5. Fill all fields with profile data. 6. Write cover letter if required. 7. Upload resume. 8. Submit application. 9. Go back and repeat.",
+      "ativo": true
+    },
+    {
+      "nome": "Indeed India",
+      "urls_busca": [
+        "https://in.indeed.com/jobs?q=java+developer&l=remote",
+        "https://in.indeed.com/jobs?q=spring+boot+developer&l=remote",
+        "https://in.indeed.com/jobs?q=java+full+stack+developer"
+      ],
+      "tipo": "portal_vagas",
+      "instrucoes": "Look for jobs with 'Quick Apply' or 'Easy Apply'. Fill application forms and upload resume when prompted.",
+      "ativo": false
+    },
+    {
+      "nome": "Wellfound (AngelList)",
+      "urls_busca": [
+        "https://wellfound.com/jobs?q=java+developer&remote=true",
+        "https://wellfound.com/jobs?q=backend+developer&remote=true"
+      ],
+      "tipo": "portal_vagas",
+      "instrucoes": "Browse startup job listings. Click each job. Apply with profile data and write a short intro message if required.",
+      "ativo": false
+    }
+  ]
+}
